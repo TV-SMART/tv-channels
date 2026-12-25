@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI SMART TV OS — إحصاء التلفازات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b1020; --card:#141b30; --line:#263154; --text:#eef2ff; --muted:#93a0c4; --accent:#e9b949; --accent2:#5eead4; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 80% -10%, #1d2a55 0%, var(--bg) 60%); color:var(--text);
+         font-family:Cairo, system-ui, sans-serif; min-height:100vh; }
+  main { max-width:960px; margin:0 auto; padding:40px 20px 60px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:28px; }
+  .logo { font-weight:800; font-size:26px; letter-spacing:1px; direction:ltr; }
+  .logo span { color:var(--accent); }
+  .sub { color:var(--muted); font-size:15px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .num { font-size:44px; font-weight:800; line-height:1.1; }
+  .num.gold { color:var(--accent); } .num.teal { color:var(--accent2); }
+  .label { color:var(--muted); font-size:14px; margin-top:6px; }
+  h2 { font-size:18px; margin:30px 0 12px; }
+  svg { width:100%; height:220px; display:block; }
+  table { width:100%; border-collapse:collapse; }
+  td, th { padding:10px 6px; border-bottom:1px solid var(--line); text-align:right; }
+  th { color:var(--muted); font-weight:600; font-size:14px; }
+  .note { color:var(--muted); font-size:13px; line-height:1.9; margin-top:28px; }
+  .empty { color:var(--muted); padding:30px 0; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="logo">AI SMART <span>TV OS</span></div>
+      <div class="sub">إحصاء التلفازات التي عليها البرنامج</div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card"><div class="num gold" id="installs">—</div><div class="label">تلفاز ثُبّت عليه البرنامج</div></div>
+    <div class="card"><div class="num teal" id="today">—</div><div class="label">تلفاز عمل اليوم</div></div>
+    <div class="card"><div class="num" id="week">—</div><div class="label">أعلى عدد في يوم خلال آخر ٧ أيام</div></div>
+    <div class="card"><div class="num" id="latest">—</div><div class="label">آخر إصدار منشور</div></div>
+  </div>
+
+  <h2>التلفازات التي عملت كل يوم (آخر ٣٠ يوماً)</h2>
+  <div class="card"><div id="chart"></div></div>
+
+  <h2>تنزيلات كل إصدار</h2>
+  <div class="card"><table><thead><tr><th>الإصدار</th><th>عدد التنزيلات</th></tr></thead><tbody id="versions"></tbody></table></div>
+
+  <p class="note">
+    كل تلفاز يرسل إشارة واحدة عند أول تشغيل للبرنامج، وإشارة واحدة في كل يوم يعمل فيه، بتنزيل ملف صغير من صفحة الإصدارات.
+    لا يُرسل اسم ولا رقم جهاز ولا أي بيانات أخرى. التلفازات التي عليها إصدار أقدم من 1.0.1 لا تُحسب حتى تتحدث.
+    <br>يُحدَّث العدد الآن مباشرة، والرسم اليومي كل ليلة. <span id="updated"></span>
+  </p>
+</main>
+<script>
+const REPO = "TV-SMART/tv-channels";
+const fmt = n => Number(n).toLocaleString("ar-SA");
+const meccaDay = d => new Date(d.getTime() + 3 * 3600e3).toISOString().slice(0, 10);
+
+async function live() {
+  const r = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100`, { cache: "no-store" });
+  if (!r.ok) throw new Error(r.status);
+  let installs = 0, pings = 0, versions = {}, latest = null;
+  for (const rel of await r.json()) {
+    for (const a of rel.assets || []) {
+      if (rel.tag_name === "stats") {
+        if (a.name === "install.txt") installs = a.download_count;
+        if (a.name === "ping.txt") pings = a.download_count;
+      } else if (a.name.endsWith(".apk")) {
+        versions[rel.tag_name] = (versions[rel.tag_name] || 0) + a.download_count;
+        if (!latest || rel.published_at > latest.published_at) latest = rel;
+      }
+    }
+  }
+  return { installs, pings, versions, latest: latest && latest.tag_name };
+}
+
+function chart(days) {
+  const el = document.getElementById("chart");
+  if (!days.length) { el.innerHTML = '<div class="empty">لا توجد بيانات بعد — تظهر بعد أول ليلة</div>'; return; }
+  const W = 900, H = 220, pad = 28, max = Math.max(1, ...days.map(d => d.n));
+  const bw = (W - pad * 2) / days.length;
+  let s = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">`;
+  days.forEach((d, i) => {
+    const h = (H - pad * 2) * d.n / max, x = W - pad - (i + 1) * bw, y = H - pad - h;
+    s += `<rect x="${x + bw * 0.15}" y="${y}" width="${bw * 0.7}" height="${Math.max(h, 1)}" rx="4" fill="#5eead4"><title>${d.date}: ${fmt(d.n)}</title></rect>`;
+    if (days.length <= 14 || i % 5 === 0) s += `<text x="${x + bw / 2}" y="${H - 8}" fill="#93a0c4" font-size="12" text-anchor="middle">${d.date.slice(5)}</text>`;
+    if (d.n) s += `<text x="${x + bw / 2}" y="${y - 6}" fill="#eef2ff" font-size="12" text-anchor="middle">${fmt(d.n)}</text>`;
+  });
+  el.innerHTML = s + "</svg>";
+}
+
+(async () => {
+  let hist = { days: [] };
+  try { hist = await (await fetch("stats.json", { cache: "no-store" })).json(); } catch (e) {}
+  const snaps = hist.days || [];
+  // تلفازات كل يوم = فرق عدّاد الإشارات بين لقطتين متتاليتين
+  const daily = [];
+  for (let i = 1; i < snaps.length; i++) daily.push({ date: snaps[i].date, n: Math.max(0, snaps[i].pings - snaps[i - 1].pings) });
+  let now = null;
+  try { now = await live(); } catch (e) {}
+  const last = snaps[snaps.length - 1];
+  const today = meccaDay(new Date());
+  const before = [...snaps].reverse().find(s => s.date < today);
+  const src = now || last || { installs: 0, pings: 0, versions: {} };
+  document.getElementById("installs").textContent = fmt(src.installs);
+  document.getElementById("today").textContent = now ? fmt(Math.max(0, now.pings - (before ? before.pings : 0))) : "—";
+  const week = daily.slice(-7).map(d => d.n);
+  document.getElementById("week").textContent = week.length ? fmt(Math.max(...week)) : "—";
+  const vers = Object.entries(src.versions || {}).sort((a, b) => b[0].localeCompare(a[0], undefined, { numeric: true }));
+  document.getElementById("latest").textContent = (now && now.latest) || (vers[0] && vers[0][0]) || "—";
+  document.getElementById("versions").innerHTML = vers.length
+    ? vers.map(([t, n]) => `<tr><td dir="ltr" style="text-align:right">${t}</td><td>${fmt(n)}</td></tr>`).join("")
+    : '<tr><td colspan="2" class="empty">لم يُنشر إصدار بعد</td></tr>';
+  chart(daily.slice(-30));
+  if (hist.updated) document.getElementById("updated").textContent = "آخر لقطة يومية: " + hist.updated.replace("T", " ").slice(0, 16);
+})();
+</script>
+</body>
+</html>
