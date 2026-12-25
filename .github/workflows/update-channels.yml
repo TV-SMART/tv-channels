@@ -1,0 +1,31 @@
+# تحديث قائمة القنوات يومياً: يفحص الروابط ويضيف البدائل ويستبدل المعطّل، ثم ينشر channels.json
+# التلفاز يقرأ: https://raw.githubusercontent.com/<الحساب>/<المستودع>/main/channels.json
+name: update-channels
+on:
+  schedule:
+    - cron: "0 3 * * *"   # ٦ صباحاً بتوقيت مكة
+  workflow_dispatch: {}    # تشغيل يدوي من صفحة Actions
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # --keep: الخوادم خارج السعودية قد لا ترى بعض القنوات، فلا يُحذف رابط فشل فحصه
+      # يفشل الفحص (ولا يُنشر شيء) إن تعطّل أكثر من ربع القنوات
+      - run: python3 -I update_links.py --list channels.json --keep
+      - name: نشر القائمة إن تغيّرت
+        run: |
+          python3 -I -c "import json; d=json.load(open('channels.json')); assert len(d) >= 20"
+          if ! git diff --quiet channels.json; then
+            git config user.name "channels-bot"
+            git config user.email "channels-bot@users.noreply.github.com"
+            git add channels.json
+            git commit -m "تحديث روابط القنوات $(date -u +%F)"
+            git push
+          fi
