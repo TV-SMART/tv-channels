@@ -972,22 +972,6 @@
   "logo": "channels/logos/iqraa_quran.png"
  },
  {
-  "id": "atfal_mawaheb",
-  "name": "أطفال ومواهب",
-  "category": "kids",
-  "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
-  "match": "AtfalMawahebTV.sa",
-  "logo": "channels/logos/atfal_mawaheb.png"
- },
- {
-  "id": "koogi_tv",
-  "name": "كوجي",
-  "category": "kids",
-  "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
-  "match": "KoogiTV.eg",
-  "logo": "channels/logos/koogi_tv.png"
- },
- {
   "id": "ajman_tv",
   "name": "عجمان",
   "category": "gulf",
