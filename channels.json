@@ -1141,5 +1141,172 @@
   "url": "https://ch14.tv/live/ch4teendoc/playlist.m3u8",
   "match": "Ch4TeenDocumentary.kw",
   "logo": "channels/logos/ch4teen_doc.png"
+ },
+ {
+  "id": "al_resalah",
+  "name": "الرسالة",
+  "category": "religious",
+  "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
+  "match": "AlResalah.sa",
+  "referer": "https://rotana.net/",
+  "logo": "channels/logos/al_resalah.png"
+ },
+ {
+  "id": "iqraa",
+  "name": "اقرأ",
+  "category": "religious",
+  "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
+  "match": "IqraaArabic.sa",
+  "logo": "channels/logos/iqraa.png"
+ },
+ {
+  "id": "huda_tv",
+  "name": "هدى (بالإنجليزية)",
+  "category": "religious",
+  "url": "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8",
+  "match": "HudaTV.eg",
+  "logo": "channels/logos/huda_tv.png"
+ },
+ {
+  "id": "rotana_drama",
+  "name": "روتانا دراما",
+  "category": "series",
+  "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
+  "match": "RotanaDrama.sa",
+  "referer": "https://rotana.net/",
+  "logo": "channels/logos/rotana_drama.png"
+ },
+ {
+  "id": "rotana_khalijia",
+  "name": "روتانا خليجية",
+  "category": "gulf",
+  "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
+  "match": "RotanaKhalijia.sa",
+  "referer": "https://rotana.net/",
+  "logo": "channels/logos/rotana_khalijia.png"
+ },
+ {
+  "id": "rotana_comedy",
+  "name": "روتانا كوميدي",
+  "category": "movies",
+  "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
+  "match": "RotanaComedy.sa",
+  "referer": "https://rotana.net/",
+  "logo": "channels/logos/rotana_comedy.png"
+ },
+ {
+  "id": "rotana_cinema_egypt",
+  "name": "روتانا سينما مصر",
+  "category": "movies",
+  "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
+  "match": "RotanaCinemaEgypt.eg",
+  "referer": "https://rotana.net/",
+  "logo": "channels/logos/rotana_cinema_egypt.png"
+ },
+ {
+  "id": "jordan_sport",
+  "name": "الأردن الرياضية",
+  "category": "sports",
+  "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+  "match": "JordanSport.jo",
+  "logo": "channels/logos/jordan_sport.png"
+ },
+ {
+  "id": "tele_liban",
+  "name": "تلفزيون لبنان",
+  "category": "arab",
+  "url": "https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8",
+  "match": "TeleLiban.lb",
+  "logo": "channels/logos/tele_liban.png"
+ },
+ {
+  "id": "sharqiya_kalba",
+  "name": "الشرقية من كلباء",
+  "category": "gulf",
+  "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
+  "match": "AlSharqiyaMinKabla.ae",
+  "logo": "channels/logos/sharqiya_kalba.png"
+ },
+ {
+  "id": "closeup_china",
+  "name": "الصين عن قرب",
+  "category": "documentary",
+  "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
+  "match": "CloseUpChina.cn",
+  "logo": "channels/logos/closeup_china.png"
+ },
+ {
+  "id": "discovering_china",
+  "name": "اكتشف الصين",
+  "category": "documentary",
+  "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
+  "match": "DiscoveringChina.cn",
+  "logo": "channels/logos/discovering_china.png"
+ },
+ {
+  "id": "my_destination",
+  "name": "وجهتي للسفر",
+  "category": "documentary",
+  "url": "https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8",
+  "match": "MyDestinationTV.us",
+  "logo": "channels/logos/my_destination.png",
+  "light": true
+ },
+ {
+  "id": "pbs_kids",
+  "name": "PBS للأطفال",
+  "category": "kids",
+  "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
+  "match": "PBSKids.us",
+  "logo": "channels/logos/pbs_kids.png"
+ },
+ {
+  "id": "babyfirst",
+  "name": "بيبي فيرست",
+  "category": "kids",
+  "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+  "match": "BabyFirst.us",
+  "logo": "channels/logos/babyfirst.png",
+  "light": true
+ },
+ {
+  "id": "ninja_kidz",
+  "name": "نينجا كيدز",
+  "category": "kids",
+  "url": "https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8",
+  "match": "NinjaKidzTV.us",
+  "logo": "channels/logos/ninja_kidz.png"
+ },
+ {
+  "id": "smurf_tv",
+  "name": "السنافر",
+  "category": "kids",
+  "url": "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8",
+  "match": "SmurfTV.us",
+  "logo": "channels/logos/smurf_tv.png"
+ },
+ {
+  "id": "toongoggles",
+  "name": "تون جوجلز",
+  "category": "kids",
+  "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37",
+  "match": "ToonGoggles.us",
+  "logo": "channels/logos/toongoggles.png"
+ },
+ {
+  "id": "watch_it_kid",
+  "name": "واتش إت كيد",
+  "category": "kids",
+  "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245",
+  "match": "WatchitKID.us",
+  "logo": "channels/logos/watch_it_kid.png"
+ },
+ {
+  "id": "mr_bean_animated",
+  "name": "مستر بين كرتون",
+  "category": "kids",
+  "url": "https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8",
+  "match": "MrBeanAnimated.uk",
+  "logo": "channels/logos/mr_bean_animated.png"
  }
 ]
