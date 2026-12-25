@@ -962,5 +962,184 @@
   "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
   "logo": "channels/logos/sharjah_radio_quran.png",
   "match": "SharjahRadioQuran.ae"
+ },
+ {
+  "id": "iqraa_quran",
+  "name": "اقرأ القرآن",
+  "category": "religious",
+  "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
+  "match": "IqraaQuran.sa",
+  "logo": "channels/logos/iqraa_quran.png"
+ },
+ {
+  "id": "atfal_mawaheb",
+  "name": "أطفال ومواهب",
+  "category": "kids",
+  "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+  "match": "AtfalMawahebTV.sa",
+  "logo": "channels/logos/atfal_mawaheb.png"
+ },
+ {
+  "id": "koogi_tv",
+  "name": "كوجي",
+  "category": "kids",
+  "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+  "match": "KoogiTV.eg",
+  "logo": "channels/logos/koogi_tv.png"
+ },
+ {
+  "id": "ajman_tv",
+  "name": "عجمان",
+  "category": "gulf",
+  "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+  "match": "AjmanTV.ae",
+  "logo": "channels/logos/ajman_tv.png"
+ },
+ {
+  "id": "al_wousta_tv",
+  "name": "الوسطى",
+  "category": "gulf",
+  "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+  "match": "AlWoustaTV.ae",
+  "logo": "channels/logos/al_wousta_tv.png",
+  "light": true
+ },
+ {
+  "id": "sharjah_radio",
+  "name": "إذاعة الشارقة",
+  "category": "radio",
+  "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
+  "match": "SharjahRadio.ae",
+  "logo": "channels/logos/sharjah_radio.png"
+ },
+ {
+  "id": "mbc_loud",
+  "name": "MBC لاود",
+  "category": "radio",
+  "url": "https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8",
+  "match": "MBCLoud.sa",
+  "logo": "channels/logos/mbc_loud.png"
+ },
+ {
+  "id": "asharq_radio",
+  "name": "راديو الشرق",
+  "category": "business",
+  "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
+  "match": "AsharqRadio.sa",
+  "logo": "channels/logos/asharq_radio.png"
+ },
+ {
+  "id": "al_ghad_tv",
+  "name": "الغد",
+  "category": "news",
+  "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+  "match": "AlGhadTV.eg",
+  "logo": "channels/logos/al_ghad_tv.png"
+ },
+ {
+  "id": "al24_news",
+  "name": "الجزائر 24",
+  "category": "news",
+  "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
+  "match": "AL24News.dz",
+  "logo": "channels/logos/al24_news.png",
+  "light": true
+ },
+ {
+  "id": "el_watania_1",
+  "name": "الوطنية 1 تونس",
+  "category": "arab",
+  "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
+  "match": "ElWatania1.tn",
+  "logo": "channels/logos/el_watania_1.png"
+ },
+ {
+  "id": "el_watania_2",
+  "name": "الوطنية 2 تونس",
+  "category": "arab",
+  "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+  "match": "ElWatania2.tn",
+  "logo": "channels/logos/el_watania_2.png"
+ },
+ {
+  "id": "chada_tv",
+  "name": "شدى",
+  "category": "music",
+  "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+  "match": "ChadaTV.ma",
+  "logo": "channels/logos/chada_tv.png"
+ },
+ {
+  "id": "jordan_drama",
+  "name": "الأردن دراما",
+  "category": "series",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8",
+  "match": "JordanDrama.jo",
+  "logo": "channels/logos/jordan_drama.png"
+ },
+ {
+  "id": "jordan_comedy",
+  "name": "الأردن كوميديا",
+  "category": "series",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8",
+  "match": "JordanComedy.jo",
+  "logo": "channels/logos/jordan_comedy.png"
+ },
+ {
+  "id": "jordan_kitchen",
+  "name": "مطبخ الأردن",
+  "category": "variety",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8",
+  "match": "JordanKitchen.jo",
+  "logo": "channels/logos/jordan_kitchen.png"
+ },
+ {
+  "id": "jordan_songs",
+  "name": "أغاني الأردن",
+  "category": "music",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8",
+  "match": "JordanSongs.jo",
+  "logo": "channels/logos/jordan_songs.png"
+ },
+ {
+  "id": "jordan_tourism",
+  "name": "سياحة الأردن",
+  "category": "documentary",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8",
+  "match": "JordanTourism.jo",
+  "logo": "channels/logos/jordan_tourism.png",
+  "light": true
+ },
+ {
+  "id": "jordan_archive",
+  "name": "أرشيف الأردن",
+  "category": "variety",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8",
+  "match": "JordanArchive.jo",
+  "logo": "channels/logos/jordan_archive.png"
+ },
+ {
+  "id": "palestine_edu",
+  "name": "فلسطين التعليمية",
+  "category": "kids",
+  "url": "https://pbc.furrera.ps/PalestineEDU/index.m3u8",
+  "match": "PalestineEdu.ps",
+  "logo": "channels/logos/palestine_edu.png"
+ },
+ {
+  "id": "story_channel",
+  "name": "ستوري",
+  "category": "documentary",
+  "url": "https://136044159.r.cdnsun.net/storychannel.m3u8",
+  "match": "StoryChannelTV.ma",
+  "logo": "channels/logos/story_channel.png"
+ },
+ {
+  "id": "ch4teen_doc",
+  "name": "Ch4Teen وثائقي",
+  "category": "documentary",
+  "url": "https://ch14.tv/live/ch4teendoc/playlist.m3u8",
+  "match": "Ch4TeenDocumentary.kw",
+  "logo": "channels/logos/ch4teen_doc.png"
  }
 ]
