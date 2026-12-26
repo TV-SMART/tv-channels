@@ -113,6 +113,7 @@
   "logo": "channels/logos/france_24_arabic.png",
   "match": "France24.fr",
   "backups": [
+   "https://france24.lls.pbs.org/index.m3u8",
    "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
   ]
  },
@@ -1291,6 +1292,10 @@
   "category": "kids",
   "url": "https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8",
   "match": "MrBeanAnimated.uk",
-  "logo": "channels/logos/mr_bean_animated.png"
+  "logo": "channels/logos/mr_bean_animated.png",
+  "backups": [
+   "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8",
+   "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8"
+  ]
  }
 ]
