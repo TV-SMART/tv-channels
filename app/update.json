@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "1.0.4",
- "apk": "https://github.com/TV-SMART/tv-channels/releases/download/v1.0.4/ai-smart-tv-os-1.0.4.apk",
- "sha256": "a257cab83e1a4cf734322e08295753e9ceaca89afefca4b28dd120453dbb63da",
- "notes": "• زر Home يبقى للبرنامج دائماً: إن ألغى النظام تفعيله بعد تحديث يعيده البرنامج وحده"
+ "versionCode": 15,
+ "versionName": "1.0.5",
+ "apk": "https://github.com/TV-SMART/tv-channels/releases/download/v1.0.5/ai-smart-tv-os-1.0.5.apk",
+ "sha256": "45868c3bc6aa2e5ffe848470ffaf27545108c5bc45d3cf917369aeba3f3cf6d6",
+ "notes": "شاشة واي فاي جديدة داخل البرنامج: رقم الجهاز وتفاصيل الاتصال، كلمة المرور ظاهرة، شبكة مخفية، إعدادات متقدمة وفحص الإنترنت والشبكات المحفوظة • كشف المدينة تلقائياً بدقة أكبر • التنقل في الإعدادات يقف عند آخر القائمة • إصلاح فتح إعدادات الواي فاي وزر الرئيسية • أداء أخف على الأجهزة محدودة الذاكرة"
 }
