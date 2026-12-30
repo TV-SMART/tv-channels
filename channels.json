@@ -1303,5 +1303,102 @@
    "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8",
    "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8"
   ]
+ },
+ {
+  "id": "ktv1",
+  "name": "تلفزيون الكويت",
+  "category": "gulf",
+  "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+  "logo": "channels/logos/ktv1.png",
+  "match": "KTV1.kw"
+ },
+ {
+  "id": "ktv2",
+  "name": "الكويت 2",
+  "category": "gulf",
+  "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+  "logo": "channels/logos/ktv2.png",
+  "match": "KTV2.kw"
+ },
+ {
+  "id": "ktv_arabe",
+  "name": "الكويت العربي",
+  "category": "gulf",
+  "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+  "logo": "channels/logos/ktv_arabe.png",
+  "match": "KTVArabe.kw"
+ },
+ {
+  "id": "ktv_news",
+  "name": "الكويت الإخبارية",
+  "category": "news",
+  "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+  "logo": "channels/logos/ktv_news.png",
+  "match": "KTVNews.kw"
+ },
+ {
+  "id": "ktv_alqurain",
+  "name": "القرين",
+  "category": "religious",
+  "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b4000000_t64MTA4MHA=.m3u8",
+  "logo": "channels/logos/ktv_alqurain.png",
+  "match": "KTVAlQurain.kw"
+ },
+ {
+  "id": "ktv_ethraa",
+  "name": "إثراء",
+  "category": "religious",
+  "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+  "logo": "channels/logos/ktv_ethraa.png",
+  "match": "KTVEthraa.kw"
+ },
+ {
+  "id": "ktv_sport_plus",
+  "name": "الكويت الرياضية 2",
+  "category": "sports",
+  "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8",
+  "logo": "channels/logos/ktv_sport_plus.png",
+  "match": "KTVSportPlus.kw"
+ },
+ {
+  "id": "bahrain_tv",
+  "name": "البحرين",
+  "category": "gulf",
+  "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
+  "logo": "channels/logos/bahrain_tv.png",
+  "match": "BahrainTV.bh",
+  "light": true
+ },
+ {
+  "id": "amman_tv",
+  "name": "عمّان",
+  "category": "arab",
+  "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
+  "logo": "channels/logos/amman_tv.png",
+  "match": "AmmanTV.jo"
+ },
+ {
+  "id": "atfal_mawaheb",
+  "name": "أطفال ومواهب",
+  "category": "kids",
+  "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+  "logo": "channels/logos/atfal_mawaheb.png",
+  "match": "AtfalMawahebTV.sa"
+ },
+ {
+  "id": "koogi_tv",
+  "name": "كوجي",
+  "category": "kids",
+  "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+  "logo": "channels/logos/koogi_tv.png",
+  "match": "KoogiTV.eg"
+ },
+ {
+  "id": "makkah_tv",
+  "name": "مكة",
+  "category": "religious",
+  "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
+  "logo": "channels/logos/makkah_tv.png",
+  "match": "MakkahTV.sa"
  }
 ]
