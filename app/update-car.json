@@ -1,7 +1,7 @@
 {
- "versionCode": 16,
- "versionName": "1.0.6-car",
+ "versionCode": 18,
+ "versionName": "1.2.0-car",
  "apk": "https://github.com/TV-SMART/tv-channels/releases/download/car/ai-smart-car.apk",
- "sha256": "8deafcb73d72fa3b3018b3cbf7f16fb73bd211064398c1c5c2111ae16cd5489f",
- "notes": "نسخة شاشة السيارة: تعمل باللمس"
+ "sha256": "b87be1a7bec3dbbdf99b41430c518c6241ef95159062a92bdbbb9d31e26ca842",
+ "notes": "نسخة السيارة ١.٢: صفحات الاتصال والموسيقى والبلوتوث بنفس التصميم، المساعد الذكي ولوحة مفاتيح كبيرة، تحسين بلمسة، إلغاء التعتيم، بلا قفل أثناء السير"
 }
