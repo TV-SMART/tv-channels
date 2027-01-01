@@ -113,6 +113,7 @@
   "logo": "channels/logos/france_24_arabic.png",
   "match": "France24.fr",
   "backups": [
+   "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
    "https://france24.lls.pbs.org/index.m3u8",
    "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
   ]
@@ -561,17 +562,23 @@
   "id": "asharq_documentary",
   "name": "الشرق الوثائقية",
   "category": "documentary",
-  "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+  "url": "https://live-documentary.asharq.com/asharq.m3u8",
   "logo": "channels/logos/asharq_documentary.png",
-  "match": "AsharqDocumentary.sa"
+  "match": "AsharqDocumentary.sa",
+  "backups": [
+   "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8"
+  ]
  },
  {
   "id": "asharq_discovery",
   "name": "الشرق ديسكفري",
   "category": "documentary",
-  "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+  "url": "https://live-discovery.asharq.com/asharq.m3u8",
   "logo": "channels/logos/asharq_discovery.png",
-  "match": "AsharqDiscovery.sa"
+  "match": "AsharqDiscovery.sa",
+  "backups": [
+   "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
+  ]
  },
  {
   "id": "al_arabiya_programs",
@@ -658,9 +665,12 @@
   "id": "qatar_television",
   "name": "قطر",
   "category": "gulf",
-  "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+  "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
   "logo": "channels/logos/qatar_television.png",
-  "match": "QatarTelevision.qa"
+  "match": "QatarTelevision.qa",
+  "backups": [
+   "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"
+  ]
  },
  {
   "id": "qatar_television_2",
@@ -1009,9 +1019,12 @@
   "id": "asharq_radio",
   "name": "راديو الشرق",
   "category": "business",
-  "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
+  "url": "https://live-radio.asharq.com/asharq.m3u8",
   "match": "AsharqRadio.sa",
-  "logo": "channels/logos/asharq_radio.png"
+  "logo": "channels/logos/asharq_radio.png",
+  "backups": [
+   "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
+  ]
  },
  {
   "id": "al_ghad_tv",
