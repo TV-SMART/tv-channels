@@ -23,7 +23,7 @@ LIST = ROOT / "app/src/main/assets/channels/channels.json"
 INDEX = "https://iptv-org.github.io/iptv/index.m3u"
 UA = "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 # خوادم إعادة بث غير رسمية أو محجوبة جغرافياً — لا تُستخدم
-BAD = ("omxx", "alwaysdata", "dothome", "workers.dev", "antik.sk", "bein", "github.io", "pluto", "samsung", "/udp/", "/rtp/")
+BAD = ("omxx", "alwaysdata", "dothome", "workers.dev", "antik.sk", "bein", "github.io", "pluto", "samsung", "/udp/", "/rtp/", "maythamserver")
 MAX_BACKUPS = 3
 
 
